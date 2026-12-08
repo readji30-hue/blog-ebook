@@ -130,7 +130,7 @@ form .btn:disabled{opacity:.55;cursor:wait}
 <label class=ck><input type=checkbox name=ad value=Y><span>[필수] 전자책과 함께 무료특강 안내(광고)를 메일로 받는 데 동의해요</span></label>
 <button class=btn>전자책 신청하기</button><p id=er role=alert></p></form><div class=ft>체험단 선정과 수익은 개인의 활동에 따라 다르며 보장되지 않습니다.</div></section>
 <script>document.getElementById('bk2').src=document.querySelector('#s1 .book').src;
-const API="";
+const API="https://script.google.com/macros/s/AKfycbzGlK93vZq7MV4UaCT8RFxlfFvacOeO6S4ANipdPemt5CDKhWvQYIU3kEovBxgNlswEWQ/exec";
 const f=document.getElementById('apply'),er=document.getElementById('er'),b=f.querySelector('button');
 f.addEventListener('submit',async e=>{e.preventDefault();er.textContent='';
 const fail=(m,n)=>{er.textContent=m;if(n)f.elements[n].focus()};
