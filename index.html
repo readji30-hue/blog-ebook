@@ -78,7 +78,6 @@ form input:focus-visible,.btn:focus-visible,summary:focus-visible{outline:calc(5
 .ck{display:flex;gap:calc(18*var(--u));align-items:flex-start;font-size:calc(29*var(--u));line-height:1.4;margin-top:calc(24*var(--u));cursor:pointer}
 .ck input{width:calc(42*var(--u));height:calc(42*var(--u));flex:none;margin:0;accent-color:#2c8a4c}
 details{font-size:calc(26*var(--u));color:#5b675f;margin:calc(8*var(--u)) 0 0 calc(60*var(--u))}summary{cursor:pointer;text-decoration:underline}
-.hp{position:absolute;left:calc(-9999*var(--u))}
 form .btn{width:100%;margin-top:calc(36*var(--u));background:#0f3a22;color:var(--l);font-size:calc(46*var(--u));padding:calc(30*var(--u)) 0 calc(34*var(--u));border-radius:calc(24*var(--u));line-height:1.2}
 form .btn:disabled{opacity:.55;cursor:wait}
 #er{color:#d1263c;font-weight:700;font-size:calc(30*var(--u));margin-top:calc(18*var(--u));text-align:center}
@@ -124,7 +123,6 @@ form .btn:disabled{opacity:.55;cursor:wait}
 <form id=apply novalidate><h3 tabindex=-1>전자책 신청하기</h3><p class=d>메일로 바로 보내드려요</p>
 <label class=f>이름<input type=text name=name autocomplete=name maxlength=20 placeholder="홍길동" required></label>
 <label class=f>이메일 주소<input type=email name=email autocomplete=email inputmode=email maxlength=100 placeholder="name@naver.com" required></label>
-<input class=hp name=website tabindex=-1 autocomplete=off aria-hidden=true>
 <label class=ck><input type=checkbox name=privacy value=Y><span>[필수] 개인정보 수집·이용에 동의해요</span></label>
 <details><summary>내용 보기</summary>수집 항목: 이름, 이메일 주소<br>이용 목적: 전자책 발송, 무료특강 안내<br>보유 기간: 신청일부터 1년 (삭제를 요청하면 바로 삭제)<br>동의하지 않을 수 있으나, 이 경우 전자책을 보내드릴 수 없어요.</details>
 <label class=ck><input type=checkbox name=ad value=Y><span>[필수] 전자책과 함께 무료특강 안내(광고)를 메일로 받는 데 동의해요</span></label>
